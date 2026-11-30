@@ -6,7 +6,7 @@ export default function NaturalCasings() {
     {
       title: "Sheep Casings",
       subtitle: "SCHAFDÄRME / BOYAUX DE MOUTONS / TRIPAS DE CORDERO",
-      image: "https://www.shaheenent.com/images/pic-1a.jpg",
+      image: "/sheep-closeup.png",
       features: [
         "Fresh from slaughter house",
         "Properly cleaned and selected",
@@ -18,7 +18,7 @@ export default function NaturalCasings() {
     {
       title: "Beef Casings", 
       subtitle: "RINDERDÄRME / BCEUFS / BUEY",
-      image: "https://www.shaheenent.com/images/pic-2a.jpg",
+      image: "/beef-digestive.png",
       features: [
         "Premium quality beef casings",
         "Exact assortment and grading",
@@ -30,7 +30,7 @@ export default function NaturalCasings() {
     {
       title: "Fresh Casings",
       subtitle: "ANIMAL CASINGS - DIRECT PROCESSING",
-      image: "https://www.shaheenent.com/images/pic-3a.jpg",
+      image: "/packed-casings-crate.png",
       features: [
         "Direct from slaughter house",
         "Immediate processing",

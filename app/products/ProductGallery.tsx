@@ -8,23 +8,23 @@ export default function ProductGallery() {
   const [selectedCategory, setSelectedCategory] = useState('all');
 
   const galleryImages = [
-    { src: "https://www.shaheenent.com/images/pic-4a.jpg", category: "processing", title: "Computer Section" },
-    { src: "https://www.shaheenent.com/images/pic-5a.jpg", category: "facility", title: "Modern Selecting Hall" },
-    { src: "https://www.shaheenent.com/images/pic-5-5a.jpg", category: "processing", title: "Selecting & Grading" },
-    { src: "https://www.shaheenent.com/images/pic-6a.jpg", category: "processing", title: "Measurement Process" },
-    { src: "https://www.shaheenent.com/images/pic-6-1a.jpg", category: "processing", title: "Salting Process" },
-    { src: "https://www.shaheenent.com/images/pic-8a.jpg", category: "storage", title: "Cold Storage" },
-    { src: "https://www.shaheenent.com/images/pic-9a.jpg", category: "quality", title: "Inspection Before Delivery" },
-    { src: "https://www.shaheenent.com/images/pic-7a.jpg", category: "processing", title: "Reception Area" },
-    { src: "https://www.shaheenent.com/images/pic-7-7a.jpg", category: "team", title: "Skilled Selectors" },
-    { src: "https://www.shaheenent.com/images/pic-10a.jpg", category: "team", title: "Expert Staff" },
-    { src: "https://www.shaheenent.com/images/pic-11a.jpg", category: "facility", title: "Production Floor" },
-    { src: "https://www.shaheenent.com/images/pic-12a.jpg", category: "products", title: "Natural Casings" },
-    { src: "https://www.shaheenent.com/images/pic-16a.jpg", category: "products", title: "Sheep Casings" },
-    { src: "https://www.shaheenent.com/images/pic-17a.jpg", category: "products", title: "Beef Casings" },
-    { src: "https://www.shaheenent.com/images/pic-18a.jpg", category: "quality", title: "Quality Control" },
-    { src: "https://www.shaheenent.com/images/pic-13a.jpg", category: "other", title: "Football Products" },
-    { src: "https://www.shaheenent.com/images/pic-15a.jpg", category: "other", title: "Leather Gloves" }
+    { src: "/processing-plant.jpg", category: "processing", title: "Processing Plant" },
+    { src: "/production-hall.jpg", category: "facility", title: "Modern Processing Hall" },
+    { src: "/storage-barrels.jpg", category: "storage", title: "Salted Casings Storage" },
+    { src: "/stuffing-machine.png", category: "processing", title: "Sausage Stuffing" },
+    { src: "/sausage-filler-machine.png", category: "processing", title: "Filler Machine" },
+    { src: "/sausage-production.png", category: "processing", title: "Production Process" },
+    { src: "/hand-made-sausage.png", category: "processing", title: "Hand-Made Sausage" },
+    { src: "/processing-machine.png", category: "processing", title: "Twin-Head Processing" },
+    { src: "/cleaning-casings.png", category: "team", title: "Skilled Processing Team" },
+    { src: "/sausages-display.png", category: "team", title: "Production Selection" },
+    { src: "/casings-ring.png", category: "facility", title: "Natural Casing Product" },
+    { src: "/packed-casings-crate.png", category: "products", title: "Packed Natural Casings" },
+    { src: "/sheep-closeup.png", category: "products", title: "Sheep Casings" },
+    { src: "/beef-digestive.png", category: "products", title: "Beef Casings" },
+    { src: "/bundled-casings.png", category: "quality", title: "Quality Bundling" },
+    { src: "/halal-seal.png", category: "quality", title: "Halal Food Certified" },
+    { src: "/iso-seal.png", category: "quality", title: "ISO Certified Company" }
   ];
 
   const categories = [

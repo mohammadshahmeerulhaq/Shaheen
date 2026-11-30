@@ -9,7 +9,7 @@ export default function ProductsHero() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
         style={{
-          backgroundImage: `url('https://www.shaheenent.com/images/pic-0.jpg')`
+          backgroundImage: `url('/production-hall.jpg')`
         }}
       />
       <div className="relative container mx-auto px-6">

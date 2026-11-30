@@ -8,7 +8,7 @@ export default function HeroSection() {
     <section 
       className="relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center"
       style={{
-        backgroundImage: `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://readdy.ai/api/search-image?query=Modern%20meat%20processing%20facility%20with%20natural%20sausage%20casings%20production%20line%2C%20industrial%20food%20processing%20equipment%2C%20clean%20hygienic%20environment%2C%20professional%20workers%20in%20white%20uniforms%2C%20quality%20control%20stations%2C%20stainless%20steel%20machinery%2C%20bright%20lighting%2C%20ISO%20certified%20facility%20background%2C%20food%20safety%20standards%2C%20European%20Union%20approved%20plant&width=1920&height=1080&seq=hero1&orientation=landscape')`
+        backgroundImage: `linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('/processing-plant.jpg')`
       }}
     >
       <div className="container mx-auto px-6 py-24">

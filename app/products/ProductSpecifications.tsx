@@ -93,7 +93,7 @@ export default function ProductSpecifications() {
             </div>
             <div className="text-center">
               <img 
-                src="https://www.shaheenent.com/images/reg_no.jpg" 
+                src="/iso-seal.png"
                 alt="Registration Certificate"
                 className="mx-auto rounded-lg shadow-md max-w-full h-auto"
               />

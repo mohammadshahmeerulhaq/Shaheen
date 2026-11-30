@@ -6,14 +6,14 @@ export default function ManagementTeam() {
     {
       name: "Mohammad Riaz",
       position: "Managing Director",
-      image: "https://www.shaheenent.com/images/mohammad-riaz.jpg",
+      image: "/processing-plant.jpg",
       email: "mriaz@cyber.net.pk",
       experience: "40+ years in natural casings industry"
     },
     {
       name: "Mohammad Riaz",
       position: "CEO & Founder",
-      image: "https://www.shaheenent.com/images/mohammad-riaz-2.jpg",
+      image: "/production-hall.jpg",
       email: "mriaz@cyber.net.pk",
       experience: "Established company in 1983"
     }

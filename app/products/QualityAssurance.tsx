@@ -84,12 +84,12 @@ export default function QualityAssurance() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://www.shaheenent.com/images/UKAS%20Logo.jpg" 
+                src="/inscal-logo.png"
                 alt="UKAS Certification"
                 className="w-full rounded-lg shadow-md"
               />
               <img 
-                src="https://www.shaheenent.com/images/Shaeen%20Ent%20Cert1%20Big.jpg" 
+                src="/insca-certificate.jpg"
                 alt="Shaheen Enterprise Certificate"
                 className="w-full rounded-lg shadow-md"
               />

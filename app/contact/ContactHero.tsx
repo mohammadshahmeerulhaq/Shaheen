@@ -7,7 +7,7 @@ export default function ContactHero() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
         style={{
-          backgroundImage: `url('https://readdy.ai/api/search-image?query=Modern%20office%20building%20exterior%20with%20glass%20facade%20and%20professional%20architecture%2C%20clean%20corporate%20environment%2C%20business%20headquarters%2C%20contemporary%20design%20with%20blue%20sky%20background&width=1200&height=600&seq=contact-hero&orientation=landscape')`
+          backgroundImage: `url('/production-hall.jpg')`
         }}
       />
       <div className="relative container mx-auto px-6">

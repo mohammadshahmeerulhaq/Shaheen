@@ -47,7 +47,7 @@ export default function QualitySection() {
           
           <div>
             <img 
-              src="https://readdy.ai/api/search-image?query=Quality%20control%20inspection%20in%20meat%20processing%20facility%2C%20skilled%20workers%20examining%20natural%20casings%2C%20hygienically%20clean%20environment%2C%20professional%20quality%20assurance%20testing%2C%20food%20safety%20standards%2C%20ISO%20certified%20facility%2C%20white%20uniforms%2C%20modern%20equipment%2C%20precision%20measurement%20tools&width=600&height=500&seq=quality1&orientation=landscape"
+              src="/processing-machine.png"
               alt="Quality Control Process"
               className="rounded-xl shadow-lg w-full h-auto object-cover object-top"
             />
