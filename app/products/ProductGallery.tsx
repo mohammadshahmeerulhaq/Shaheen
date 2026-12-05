@@ -22,9 +22,7 @@ export default function ProductGallery() {
     { src: "/packed-casings-crate.png", category: "products", title: "Packed Natural Casings" },
     { src: "/sheep-closeup.png", category: "products", title: "Sheep Casings" },
     { src: "/beef-digestive.png", category: "products", title: "Beef Casings" },
-    { src: "/bundled-casings.png", category: "quality", title: "Quality Bundling" },
-    { src: "/halal-seal.png", category: "quality", title: "Halal Food Certified" },
-    { src: "/iso-seal.png", category: "quality", title: "ISO Certified Company" }
+    { src: "/bundled-casings.png", category: "quality", title: "Quality Bundling" }
   ];
 
   const categories = [

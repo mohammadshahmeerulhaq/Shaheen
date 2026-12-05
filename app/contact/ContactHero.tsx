@@ -17,7 +17,7 @@ export default function ContactHero() {
           </h1>
           <p className="text-xl mb-8 leading-relaxed">
             Get in touch with us for premium quality natural casings. We're here to serve customers worldwide 
-            with our 40+ years of experience in the industry.
+            with our 60+ years of experience in the industry.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:+92-21-32530971" className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors whitespace-nowrap cursor-pointer">

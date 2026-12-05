@@ -92,6 +92,10 @@ export default function ContactInfo() {
                   <i className="ri-map-line text-blue-600 mr-2 w-5 h-5 flex items-center justify-center"></i>
                   <span className="text-gray-700">Romania</span>
                 </div>
+                <div className="flex items-center">
+                  <i className="ri-map-line text-blue-600 mr-2 w-5 h-5 flex items-center justify-center"></i>
+                  <span className="text-gray-700">Egypt</span>
+                </div>
               </div>
             </div>
           </div>

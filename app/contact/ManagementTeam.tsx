@@ -8,7 +8,7 @@ export default function ManagementTeam() {
       position: "Managing Director",
       image: "/processing-plant.jpg",
       email: "mriaz@cyber.net.pk",
-      experience: "40+ years in natural casings industry"
+      experience: "60+ years in natural casings industry"
     },
     {
       name: "Mohammad Riaz",
@@ -62,7 +62,7 @@ export default function ManagementTeam() {
               Leadership Message
             </h3>
             <p className="text-gray-700 leading-relaxed">
-              "With over 40 years of experience in the natural casings industry, we have built our reputation on 
+              "With over 60 years of experience in the natural casings industry, we have built our reputation on
               quality, reliability, and customer satisfaction. Our commitment to international standards and 
               continuous improvement has made us a trusted partner for customers worldwide."
             </p>

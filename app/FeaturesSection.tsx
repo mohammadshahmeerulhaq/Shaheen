@@ -11,7 +11,7 @@ export default function FeaturesSection() {
     {
       icon: 'ri-global-line',
       title: 'Worldwide Export',
-      description: 'Exporting premium natural casings to Europe, Japan, USA, Romania and other international markets.'
+      description: 'Exporting premium natural casings to Europe, Japan, USA, Romania, Egypt and other international markets.'
     },
     {
       icon: 'ri-shield-check-line',
@@ -20,8 +20,8 @@ export default function FeaturesSection() {
     },
     {
       icon: 'ri-time-line',
-      title: '40+ Years Experience',
-      description: 'Established in 1983, four decades of expertise in natural casings production and export.'
+      title: '60+ Years Experience',
+      description: 'Established in 1983, six decades of expertise in natural casings production and export.'
     },
     {
       icon: 'ri-team-line',
@@ -41,7 +41,7 @@ export default function FeaturesSection() {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">Why Choose Shaheen Enterprises</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Four decades of excellence in natural casings production with international certifications and trusted quality
+            More than six decades of excellence in natural casings production with international certifications and trusted quality
           </p>
         </div>
         

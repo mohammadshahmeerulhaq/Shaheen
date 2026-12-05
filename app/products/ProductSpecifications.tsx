@@ -72,33 +72,22 @@ export default function ProductSpecifications() {
           ))}
         </div>
 
-        <div className="mt-16 bg-blue-50 rounded-lg p-8">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Origin & Quality</h3>
-              <ul className="space-y-3">
-                <li className="flex items-start">
-                  <i className="ri-map-pin-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
-                  <span className="text-gray-700">Pakistani, Afghani & Australian Sheep Casings</span>
-                </li>
-                <li className="flex items-start">
-                  <i className="ri-shield-check-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
-                  <span className="text-gray-700">ISO 9001-2008 Certified</span>
-                </li>
-                <li className="flex items-start">
-                  <i className="ri-truck-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
-                  <span className="text-gray-700">In-time shipment guaranteed</span>
-                </li>
-              </ul>
-            </div>
-            <div className="text-center">
-              <img 
-                src="/iso-seal.png"
-                alt="Registration Certificate"
-                className="mx-auto rounded-lg shadow-md max-w-full h-auto"
-              />
-            </div>
-          </div>
+        <div className="mt-16 bg-blue-50 rounded-lg p-8 max-w-2xl mx-auto">
+          <h3 className="text-2xl font-bold text-gray-900 mb-4">Origin & Quality</h3>
+          <ul className="space-y-3">
+            <li className="flex items-start">
+              <i className="ri-map-pin-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
+              <span className="text-gray-700">Pakistani, Afghani & Australian Sheep Casings</span>
+            </li>
+            <li className="flex items-start">
+              <i className="ri-shield-check-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
+              <span className="text-gray-700">ISO 9001-2008 Certified</span>
+            </li>
+            <li className="flex items-start">
+              <i className="ri-truck-line text-blue-600 mt-1 mr-2 w-4 h-4 flex items-center justify-center"></i>
+              <span className="text-gray-700">In-time shipment guaranteed</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

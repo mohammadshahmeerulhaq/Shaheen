@@ -16,12 +16,6 @@ export default function ProductsSection() {
       description: 'High-grade beef casings suitable for various sausage types with excellent texture and durability.',
       specifications: ['16/+mm, 18/+mm & 20/+mm', 'Original quality grades', 'IA, AB, IB, IC categories'],
       image: '/beef-digestive.png'
-    },
-    {
-      title: 'Fresh Casings',
-      description: 'Direct from slaughter house, fresh casings with natural white color without chemical treatment.',
-      specifications: ['Fresh from slaughter house', 'Natural white color', 'No chemical treatment'],
-      image: '/packed-casings-tray.png'
     }
   ];
 
@@ -35,7 +29,7 @@ export default function ProductsSection() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {products.map((product, index) => (
             <div key={index} className="bg-gray-50 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
               <img 

@@ -152,7 +152,6 @@ export default function ContactForm() {
                     <option value="">Select a product</option>
                     <option value="sheep-casings">Sheep Casings</option>
                     <option value="beef-casings">Beef Casings</option>
-                    <option value="fresh-casings">Fresh Casings</option>
                     <option value="football">Football</option>
                     <option value="leather-gloves">Leather Gloves</option>
                     <option value="other">Other</option>

@@ -36,7 +36,6 @@ export default function Footer() {
               <li>Natural Casings</li>
               <li>Sheep Casings</li>
               <li>Beef Casings</li>
-              <li>Fresh Casings</li>
               <li>Football & Leather Gloves</li>
             </ul>
           </div>

@@ -20,7 +20,7 @@ export default function QualitySection() {
           <div>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Quality Assurance</h2>
             <p className="text-xl text-gray-600 mb-8">
-              Our merchandise are well known within and outside the country. We supply fresh casings with strong texture, 
+              Our merchandise are well known within and outside the country. We supply natural casings with strong texture,
               well selected and assorted, accurate length and free from human or foreign articles.
             </p>
             

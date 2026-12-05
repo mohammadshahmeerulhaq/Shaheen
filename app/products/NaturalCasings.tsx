@@ -8,7 +8,6 @@ export default function NaturalCasings() {
       subtitle: "SCHAFDÄRME / BOYAUX DE MOUTONS / TRIPAS DE CORDERO",
       image: "/sheep-closeup.png",
       features: [
-        "Fresh from slaughter house",
         "Properly cleaned and selected",
         "Strong texture and durability",
         "Natural white color",
@@ -26,18 +25,6 @@ export default function NaturalCasings() {
         "Strong and flexible texture",
         "International standard quality"
       ]
-    },
-    {
-      title: "Fresh Casings",
-      subtitle: "ANIMAL CASINGS - DIRECT PROCESSING",
-      image: "/packed-casings-crate.png",
-      features: [
-        "Direct from slaughter house",
-        "Immediate processing",
-        "Maximum freshness guaranteed",
-        "Skilled selection process",
-        "In-time shipment"
-      ]
     }
   ];
 
@@ -49,12 +36,12 @@ export default function NaturalCasings() {
             Natural Casings Products
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Our merchandise are well known within and outside the country. We supply fresh casings with strong texture, 
+            Our merchandise are well known within and outside the country. We supply natural casings with strong texture,
             well selected and assorted, accurate length and free from human or foreign articles.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8">
           {products.map((product, index) => (
             <div key={index} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-64 bg-gray-200 overflow-hidden">
